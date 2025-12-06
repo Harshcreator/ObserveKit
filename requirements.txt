@@ -1,0 +1,7 @@
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation
+prometheus-client
+requests
+python-dotenv
+splunk-sdk
